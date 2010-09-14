@@ -9,6 +9,9 @@ The language files of 1.25+ are *not* compatible to v1.23 or earlier.
 "Suggestions, comments, or encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/contact
 
 
+!http://a.imagehost.org/0739/Image8.png!
+
+
 !http://a.imagehost.org/0759/Image5.png!
 
 
