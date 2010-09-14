@@ -6,7 +6,7 @@ Language files included (so far: English, German, Russian, Dutch)
 The language files of 1.25+ are *not* compatible to v1.23 or earlier.
 
 "The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/changelog
-"Encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/contact
+"Suggestions, comments, or encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/contact
 
 
 !http://a.imagehost.org/0759/Image5.png!
