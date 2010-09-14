@@ -1,0 +1,23 @@
+*+Changes from 1.1 to 1.11:+*
+
+p((. This update is mainly a cosmetic one and addresses two requests: 
+ - resizable window
+ - custom fonts
+
+* Increased the font size on the main window from 8 to 10
+* Added a font selection dialog (in the menu bar), 
+  for setting a custom font/style/size/charset in the server and player tables
+* The main window is resizeable now. The 2 tables will be automaticly resized accordingly
+* Further settings will be written to the ofpmonitor.ini and loaded from there on next start:
+** window position and size
+** for each table column, the ratio `column width`:`table width`
+** filter settings
+** font settings
+
+
+*+Changes from 1.05 to 1.1:+*
+
+* Added a tray icon
+* Added winXP style controls, when using the XP dektop design
+* Built the essential code of gslist, that gets the server list, into OFPMonitor.
+  The files "gslist.exe" and "gslist-out.gsl" are not required anymore
