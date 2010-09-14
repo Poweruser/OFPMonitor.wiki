@@ -1,3 +1,10 @@
+*+Changes from 1.23 to 1.25:+*
+
+* additional language files: Russian and Dutch
+* minor adjustedments to the gui to fit the new language files
+* added the auto-join feature (when set to do so, OFPMonitor launches OFP when the game ends)
+* game duration is shown now (server table, in the status column). Works only for games that were started while OFPMonitor was already running.
+
 *+Changes from 1.22 to 1.23:+*
 
 * watched servers will be remembered
