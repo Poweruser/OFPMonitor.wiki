@@ -1,3 +1,11 @@
+*+Changes from 1.12 to 1.2:+*
+
+* language files support ( OFPM_*.lang ), an english and a german file come with it
+* some bugfixes at settings window
+* the charset from the font selection window sometimes wasn`t set correctly
+
+
+
 *+Changes from 1.1 to 1.12:+*
 
 p((. This update is mainly a cosmetic one and addresses two requests: 
