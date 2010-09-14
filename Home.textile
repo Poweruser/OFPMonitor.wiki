@@ -1,1 +1,3 @@
 Welcome to the OFPMonitor wiki!
+
+"The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/changelog
