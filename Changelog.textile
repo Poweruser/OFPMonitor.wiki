@@ -5,6 +5,7 @@ p((. This update is mainly a cosmetic one and addresses two requests:
  - custom fonts
 
 * Increased the font size on the main window from 8 to 10
+* reduced the required download bandwidth a bit by querying empty servers only every second turn
 * Added a font selection dialog (in the menu bar), 
   for setting a custom font/style/size/charset in the server and player tables
 * The main window is resizeable now. The 2 tables will be automaticly resized accordingly
