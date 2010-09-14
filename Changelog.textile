@@ -2,6 +2,7 @@
 
 * language files support ( OFPM_*.lang ), an english and a german file come with it
 * some bugfixes at settings window
+* rearranged some gui elements (Filters section and settings window)
 * the charset from the font selection window sometimes wasn`t set correctly
 
 
