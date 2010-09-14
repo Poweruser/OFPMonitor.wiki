@@ -1,4 +1,11 @@
-*+Changes from 1.26 to 1.27:+*
+*+Changes from 1.27 to 1.28:+*
+
+* seperated the player name from the startup configurations
+* player names/profiles will be read from OFP's \Users folder now
+* fixed a bug introduced in v1.27
+
+
+*+Changes from 1.26 to 1.27:+* (not availabe for d/l)
 
 * set the hotkey F5 for refreshing the server list
 * the rows of marked servers in the server list arent framed in color anymore but filled
