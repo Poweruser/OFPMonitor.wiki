@@ -1,1 +1,1 @@
-notextile. <IFRAME SRC="http://www.shouti.de/shoutbox.php?sid=12811159963768" TITLE="Shoutbox von shouti.de" width=300 height=400 FRAMEBORDER=1></IFRAME>
+notextile. <IFRAME SRC="http://www.shouti.de/shoutbox.php?sid=12811159963768"  width=600 height=400 FRAMEBORDER=1></IFRAME>
