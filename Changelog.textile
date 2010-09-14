@@ -1,3 +1,7 @@
+*+Changes from 1.22 to 1.23:+*
+
+* Servers marked to watch will be remembered
+
 *+Changes from 1.2 to 1.22:+*
 
 * fixed a possible issue on multicore cpus, where the "Join" entry was deactivated right after start, 
