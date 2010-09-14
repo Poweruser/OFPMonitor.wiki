@@ -1,0 +1,9 @@
+If you have a question, a suggestion, found a bug or encouter other problems,
+you can contact me by either
+
+* registering a github account and reporting it in the "Issues section":http://github.com/Poweruser/OFPMonitor/issues
+  (this makes it an public discussion and might help other people who have the same or similiar concerns)
+or
+* send me an email:      poweruser.rs@hotmail.com
+
+In both cases, provide enough information about matter please, like a screenshot of the application, the content of your current config file (OFPMonitor.ini), or other important details.
