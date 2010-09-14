@@ -3,7 +3,7 @@
 * set the hotkey F5 for refreshing the server list
 * the rows of marked servers in the server list arent framed in color anymore but filled
 * startup configurations can be edited now
-* before OFP is started OFPMonitor checks, if there's already a player on the server with the same name. If one is found, it asks the user if he wants to continue. This should prevent some players from accidently joining a server twice
+* before OFP is started, OFPMonitor checks, if there's already a player on the server with the same name. If one is found, it asks the user whether he wants to continue or not. This should prevent some players from accidently joining a server twice
 * for servers that use the "equalModRequired" option, only valid startup configurations are selectable in the "Join" menu. To see which mods such a server uses, right click it in the list and select "Mods"
 
 *+Changes from 1.25 to 1.26:+*
