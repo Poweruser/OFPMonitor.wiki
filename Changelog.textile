@@ -1,3 +1,9 @@
+*+Changes from 1.2 to 1.22:+*
+
+* fixed a possible issue on multicore cpus, where the "Join" entry was deactivated right after start, 
+  even though the exe file and mods were set up correctly
+* fixed possible crashes at string to integer conversions, because of corrupted query answers
+
 *+Changes from 1.12 to 1.2:+*
 
 * language files support ( OFPM_*.lang ), an english and a german file come with it
