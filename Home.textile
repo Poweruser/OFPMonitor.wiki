@@ -1,3 +1,10 @@
 Welcome to the OFPMonitor wiki!
-Current version: v1.25
+
+*Notice:
+Github's flash/html file upload plugin is currently broken, meaning that I can't add the latest version to the downloads page. I commited it instead to the source files.*
+
+Current version:  v1.25
+D/L:  "http://github.com/Poweruser/OFPMonitor/blob/master/downloads/OFPMonitor_v1.25.zip":http://github.com/Poweruser/OFPMonitor/blob/master/downloads/OFPMonitor_v1.25.zip 
+Language files included (so far: English, German, Russian, Dutch)
+
 "The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/changelog
