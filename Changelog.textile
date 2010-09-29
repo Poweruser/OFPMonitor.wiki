@@ -1,3 +1,8 @@
+*+Changes from 1.28 to 1.29:+*
+
+* launching a second instance of OFPMonitor brings the window of the first one to the front / restores it from the system tray
+* the player name set last in the settings window will be remembered
+
 *+Changes from 1.27 to 1.28:+*
 
 * seperated the player name from the startup configurations
