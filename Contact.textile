@@ -1,7 +1,7 @@
 If you have a question, a suggestion, found a bug or encouter other problems,
 you can contact me by either
 
-* leaving a message in the "shoutbox":http://wiki.github.com/Poweruser/OFPMonitor/shoutbox
+* leaving a message in the [[shoutbox|http://www.shouti.de/shoutbox.php?sid=12811159963768]]
 * registering a github account and reporting it in the "Issues section":http://github.com/Poweruser/OFPMonitor/issues
   (this makes it an public discussion and might help other people who have the same or similiar concerns)
 or
