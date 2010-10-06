@@ -1,6 +1,6 @@
 Welcome to the OFPMonitor wiki!
 
-Current version:  v1.29
+Current version:  v1.29     [[Downloads|http://github.com/Poweruser/OFPMonitor/downloads]]
 Language files included (so far: English, German, Russian, Dutch)
 
 The language files of 1.25+ are *not* compatible to v1.23 or earlier.
