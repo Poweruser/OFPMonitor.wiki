@@ -9,5 +9,3 @@ The language files of 1.25+ are *not* compatible to v1.23 or earlier.
 "The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/changelog
 "Screenshots":http://wiki.github.com/Poweruser/OFPMonitor/screenshots
 "Suggestions, comments, or encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/contact
-
-"Current Server IPs":https://github.com/Poweruser/OFPMonitor/wiki/Current-Server-IPs,-24th-November-2010
