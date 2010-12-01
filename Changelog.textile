@@ -1,6 +1,6 @@
 *+Changes from 1.29 to 1.31:+*
 
-* new language files (French, Czech), and updated other ones
+* new language files (French, Czech, Polish), and updated other ones
 * added custom notifications. When activated ( F2 ), they play a user selected mp3 file as soon and as long as their filter rules are met, additionally the server(s) which triggered the notification will be marked in the server table with a selected color.
 
 *+Changes from 1.28 to 1.29:+*
