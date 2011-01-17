@@ -1,21 +1,21 @@
-*+Changes from 1.29 to 1.31:+*
+*+Changes from 1.29 to 1.31:+* (25. November 2010)
 
 * new language files (French, Czech, Polish), and updated other ones
 * added custom notifications. When activated ( F2 ), they play a user selected mp3 file as soon and as long as their filter rules are met, additionally the server(s) which triggered the notification will be marked in the server table with a selected color.
 
-*+Changes from 1.28 to 1.29:+*
+*+Changes from 1.28 to 1.29:+*  (29. September 2010)
 
 * launching a second instance of OFPMonitor brings the window of the first one to the front / restores it from the system tray
 * the player name, set last in the settings window, will be remembered
 
-*+Changes from 1.27 to 1.28:+*
+*+Changes from 1.27 to 1.28:+*  (13. September 2010)
 
 * seperated the player name from the startup configurations
 * player names/profiles will be read from OFP's \Users folder now
 * fixed a bug introduced in v1.27
 
 
-*+Changes from 1.26 to 1.27:+* (not availabe for d/l)
+*+Changes from 1.26 to 1.27:+* (4. September 2010, not availabe for d/l)
 
 * set the hotkey F5 for refreshing the server list
 * the rows of marked servers in the server list arent framed in color anymore but filled
@@ -23,14 +23,14 @@
 * before OFP is started, OFPMonitor checks, if there's already a player on the server with the same name. If one is found, it asks the user whether he wants to continue or not. This should prevent some players from accidently joining a server twice
 * for servers that use the "equalModRequired" option, only valid startup configurations are selectable in the "Join" menu. To see which mods such a server uses, right click it in the list and select "Mods"
 
-*+Changes from 1.25 to 1.26:+*
+*+Changes from 1.25 to 1.26:+*  (27. July 2010)
 
 * added a splitter between the player and the server table, which can be used to resize them vertically
 * fixed a possible crash at a string to double conversion, because of sometimes incomplete information in the received query answer, about the 27th player. 
   +Notice:+ 
 BiS's OFP:Resistance Dedicated server only sends back information about the first 27 players on the server, any additional players are totally ignored and not listed in the query answer. Therefore I sadly have to annouce that OFPMonitor will not be able to display all players, if there are more than 27 on a server.  :(
 
-*+Changes from 1.23 to 1.25:+*
+*+Changes from 1.23 to 1.25:+*  (23. June 2010)
 
 * additional language files: Russian and Dutch
 * minor adjustedments to the gui to fit the new language files
