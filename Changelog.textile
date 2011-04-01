@@ -1,3 +1,7 @@
+*+Changes from 1.31 to 1.xx:+* (still in progress)
+
+* added "Alvo":https://github.com/Alvo 's IRC chat
+
 *+Changes from 1.29 to 1.31:+* (25. November 2010)
 
 * new language files (French, Czech, Polish), and updated other ones
