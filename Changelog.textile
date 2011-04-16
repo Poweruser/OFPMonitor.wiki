@@ -1,6 +1,12 @@
 *+Changes from 1.31 to 1.xx:+* (still in progress)
 
-* added "Alvo":https://github.com/Alvo 's IRC chat
+* added "Alvo":https://github.com/Alvo 's IRC chat client
+* Some "Equal mods required"-Option stuff:
+** added it to the server info box
+** In the Join submenu (where the mod configurations are listed), there are now two default entries at the top
+*** No mods (starts OFP without the -mod= parameter)
+*** Same mods as the server (starts OFP with the modfolders of the server)
+* updated the language files
 
 *+Changes from 1.29 to 1.31:+* (25. November 2010)
 
