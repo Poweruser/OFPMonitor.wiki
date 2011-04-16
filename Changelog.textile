@@ -1,4 +1,4 @@
-*+Changes from 1.31 to 1.xx:+* (still in progress)
+*+Changes from 1.31 to 1.40:+* (still in progress)
 
 * added "Alvo":https://github.com/Alvo 's IRC chat client
 * Some "Equal mods required"-Option stuff:
