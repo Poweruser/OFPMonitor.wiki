@@ -7,6 +7,7 @@
 *** No mods (starts OFP without the -mod= parameter)
 *** Same mods as the server (starts OFP with the modfolders of the server)
 * updated the language files
+* fixed: tray icon survives Windows Explorer (explorer.exe) crashes
 
 *+Changes from 1.29 to 1.31:+* (25. November 2010)
 
