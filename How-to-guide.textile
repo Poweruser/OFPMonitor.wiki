@@ -7,4 +7,4 @@
 ## For a visible notification select a color, in which the matching server will be marked in.
 ## Finally click "Add" to create the new rule. To activate all notification rules, use the hotkey F2 or the mainmenu entry (Mainmenu -> Notifications -> Active)
 
-The audio file of a notification rule is played and repeated the custom notifications are active and at least one matching server is found.
+The audio file of a notification rule is played and repeated as long as the custom notifications are active and at least one matching server is found.
