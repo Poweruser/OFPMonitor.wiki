@@ -1,3 +1,8 @@
+*+Changes from 1.40 to 1.41:+* (10. May 2011)
+
+* fixed: joining passworded servers
+Why didn't anyone report this earlier? I don't bite, talk to me if something doesn't work.
+
 *+Changes from 1.31 to 1.40:+* (18. April 2011)
 
 * added "Alvo":https://github.com/Alvo 's IRC chat client
