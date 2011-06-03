@@ -5,6 +5,7 @@
 * updated language files
 * the chat detects when the connection is interrupted (timeout of 6min; it takes about 5min for the server to remove the old user, connecting earlier would fail with a "nickname already in use" message) and automaticly reconnects
 * complemented the list of code contributors in the info window
+* added option for playing a mp3 file of a custom notification only once per event or in a loop
 
 *+Changes from 1.40 to 1.41:+* (10. May 2011)
 
