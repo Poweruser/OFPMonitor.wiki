@@ -1,4 +1,18 @@
-*+Changes from 1.31 to 1.40:+* (18.04.2011)
+*+Changes from 1.41 to 1.42:+* (9. June 2011)
+
+* reduced the required download bandwidth by around 20% by querying for player information only, when the number of players on a server changes, or when the server is selected in the server list
+* added a copy button in the settings window to duplicate a present startup configuration
+* updated language files
+* the chat detects when the connection is interrupted (timeout of 6min; it takes about 5min for the server to remove the old user, connecting earlier would fail with a "nickname already in use" message) and automaticly reconnects
+* complemented the list of code contributors in the info window
+* added an option for playing a mp3 file of a custom notification only once per event or in a loop
+
+*+Changes from 1.40 to 1.41:+* (10. May 2011)
+
+* fixed: joining passworded servers
+Why didn't anyone report this earlier? I don't bite, talk to me if something doesn't work.
+
+*+Changes from 1.31 to 1.40:+* (18. April 2011)
 
 * added "Alvo":https://github.com/Alvo 's IRC chat client
 * Some "Equal mods required"-Option stuff:

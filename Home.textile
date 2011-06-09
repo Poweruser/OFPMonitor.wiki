@@ -1,6 +1,6 @@
 Welcome to the OFPMonitor wiki!
 
-Current version:  v1.40    
+Current version:  v1.42    
 [[Downloads|http://github.com/Poweruser/OFPMonitor/downloads]]
 Available language files: English, German, Russian, Dutch, Czech, French, Polish
 
@@ -8,5 +8,3 @@ Available language files: English, German, Russian, Dutch, Czech, French, Polish
 "Screenshots":http://wiki.github.com/Poweruser/OFPMonitor/screenshots
 "The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/changelog
 "Suggestions, comments, or encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/contact
-
-The language files of 1.25+ are *not* compatible to v1.23 or earlier.
