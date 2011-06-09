@@ -1,4 +1,4 @@
-*+Changes from 1.41 to 1.42:+* (in progress ... )
+*+Changes from 1.41 to 1.42:+* (9. June 2011)
 
 * reduced the required download bandwidth by around 20% by querying for player information only, when the number of players on a server changes, or when the server is selected in the server list
 * added a copy button in the settings window to duplicate a present startup configuration
