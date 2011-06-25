@@ -1,3 +1,7 @@
+*+Changes from 1.42 to 1.xx:+* (in progress...)
+
+* adding support for ArmA:Cold War Assault. And while I'm at it, for OFP:Cold War Crisis as well
+
 *+Changes from 1.41 to 1.42:+* (9. June 2011)
 
 * reduced the required download bandwidth by around 20% by querying for player information only, when the number of players on a server changes, or when the server is selected in the server list
