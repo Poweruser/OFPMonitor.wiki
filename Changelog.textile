@@ -1,6 +1,7 @@
 *+Changes from 1.42 to 1.xx:+* (in progress...)
 
 * adding support for ArmA:Cold War Assault. And while I'm at it, for OFP:Cold War Crisis as well
+* grouping all the different kind of settings (general app stuff, game settings, mod folders, notifications, chat) together into one settings dialog, instead of having them scattered all over the application.
 
 *+Changes from 1.41 to 1.42:+* (9. June 2011)
 
