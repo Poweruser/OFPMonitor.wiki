@@ -1,3 +1,7 @@
+*+Changes from 1.50 to 1.51:+* (3. July 2011)
+
+* fixed a bug from v1.50 in the mods configuration settings window
+
 *+Changes from 1.42 to 1.50:+* (2. July 2011)
 
 * added support for 'ArmA: Cold War Assault' and 'Operation Flashpoint: Cold War Crisis'
