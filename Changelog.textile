@@ -11,6 +11,7 @@
 * added support for 'ArmA: Cold War Assault' and 'Operation Flashpoint: Cold War Crisis'
 * added a settings dialog for the chat
 * grouped all settings together into one settings dialog, instead of having them scattered all over the application.
+* updated language files
 
 *+Changes from 1.41 to 1.42:+* (9. June 2011)
 
