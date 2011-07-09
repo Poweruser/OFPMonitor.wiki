@@ -1,5 +1,5 @@
 *+Changes from 1.52 to 1.53:+* (9. July 2011)
-* bugfix: copying a mod-configuration added it to ofp:cwc instead of to the game, the original mod-configuration was assigned to
+* bugfix: copying a mod-configuration added it to ofp:cwc instead of to the game, the original mod-configuration was assigned to. Affected versions: 1.50, 1.51, 1.52
 
 *+Changes from 1.51 to 1.52:+* (7. July 2011)
 
