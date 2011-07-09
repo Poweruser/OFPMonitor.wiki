@@ -1,3 +1,6 @@
+*+Changes from 1.52 to 1.53:+* (9. July 2011)
+* bugfix: copying a mod-configuration added it to ofp:cwc instead of to the game, the original mod-configuration was assigned to
+
 *+Changes from 1.51 to 1.52:+* (7. July 2011)
 
 * fixed a bug, where the manual selection of the game exe files from OFP:Res and OFP:CWC was not possible in v1.50 and v1.51, if the windows registry entries of those games were missing or invalid.
