@@ -1,3 +1,21 @@
+*+Changes from 1.52 to 1.53:+* (9. July 2011)
+* bugfix: copying a mod-configuration added it to ofp:cwc instead of to the game, the original mod-configuration was assigned to. Affected versions: 1.50, 1.51, 1.52
+
+*+Changes from 1.51 to 1.52:+* (7. July 2011)
+
+* fixed a bug, where the manual selection of the game exe files from OFP:Res and OFP:CWC was not possible in v1.50 and v1.51, if the windows registry entries of those games were missing or invalid.
+
+*+Changes from 1.50 to 1.51:+* (3. July 2011)
+
+* fixed a bug from v1.50 in the mods configuration settings window
+
+*+Changes from 1.42 to 1.50:+* (2. July 2011)
+
+* added support for 'ArmA: Cold War Assault' and 'Operation Flashpoint: Cold War Crisis'
+* added a settings dialog for the chat
+* grouped all settings together into one settings dialog, instead of having them scattered all over the application.
+* updated language files
+
 *+Changes from 1.41 to 1.42:+* (9. June 2011)
 
 * reduced the required download bandwidth by around 20% by querying for player information only, when the number of players on a server changes, or when the server is selected in the server list
