@@ -2,7 +2,9 @@
 
 * added options to start a local game (sp and mp)
 * two new language files: Traditional and simplified chinese. Created by Spring roll.
-* exchanged NetMaster's TNMUDP component against Indy's TIdUDPServer. As a result OFPMonitor will no longer prevent Windows from Logging off/Shutting down
+* exchanged NetMaster's TNMUDP component against Indy's TIdUDPServer. As a result OFPMonitor will no longer prevent
+
+Windows from Logging off/Shutting down
 
 *+Changes from 1.52 to 1.53:+* (9. July 2011)
 
