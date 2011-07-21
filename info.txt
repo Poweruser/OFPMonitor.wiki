@@ -1,13 +1,1 @@
-OFPM_Chinese_Simplified.lang;1.6
-OFPM_Chinese_Traditional.lang;1.6
-OFPM_Czech.lang;1.6
-OFPM_Dutch.lang,1.6
-OFPM_English.lang;1.6
-OFPM_French.lang;1.6
-OFPM_German.lang;1.6
-OFPM_Polish.lang;1.6
-OFPM_Russian.lang;1.6
-OFPM_Updater.exe;1.6
-OFPM_UpdaterDll.dll;1.6
-OFPMonitor.exe;1.6
-OFPMonitor.exe.manifest;1.6
+OFPMonitor.exe.txt;1.6
