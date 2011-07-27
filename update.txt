@@ -1,4 +1,9 @@
-OFPMonitor.exe;1.55
-OFPMonitor.exe.manifest;1.55
-OFPM_Germany.lang;1.55
-OFPM_English.lang;1.55
+[Header]
+Version = 1.6.0.1
+[\Header]
+[Files]
+OFPMonitor.exe
+OFPMonitor.exe.manifest
+OFPM_Germany.lang
+OFPM_English.lang
+[\Files]
