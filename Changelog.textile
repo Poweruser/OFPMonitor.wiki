@@ -1,5 +1,6 @@
 *+Changes from 1.53 to 1.6.0.0:+* (in progress ...)
 
+* change in the version control
 * added options to start a local game (sp and mp)
 * added two new language files: Traditional and simplified chinese. Created by Spring roll.
 * exchanged component for the udp socket. As a result OFPMonitor will no longer prevent Windows from Logging off/Shutting down
