@@ -1,4 +1,4 @@
-*+Changes from 1.53 to 1.54:+* (in progress ...)
+*+Changes from 1.53 to 1.6.0.0:+* (in progress ...)
 
 * added options to start a local game (sp and mp)
 * added two new language files: Traditional and simplified chinese. Created by Spring roll.
