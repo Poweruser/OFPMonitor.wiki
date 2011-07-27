@@ -4,6 +4,6 @@ Version = 1.6.0.1
 [Files]
 OFPMonitor.exe
 OFPMonitor.exe.manifest
-OFPM_Germany.lang
+OFPM_German.lang
 OFPM_English.lang
 [\Files]
