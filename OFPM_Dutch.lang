@@ -144,3 +144,10 @@ LABEL_BANDWIDTH_HIGH = Høj
 LABEL_BANDWIDTH_MODERATE = Moderat
 LABEL_BANDWIDTH_LOW = Lave
 LABEL_BANDWIDTH_VERYLOW = Meget lav
+
+WINDOW_UPDATE = OFPMonitor Updater
+BUTTON_UPDATE = Tjek for opdateringer nu
+CHECKBOX_UPDATE_CHECKATSTART = Tjek for opdateringer ved opstart
+GROUPBOX_UPDATE = Opdateringer
+STRING_UPDATE1 = Ny version:
+STRING_UPDATE2 = Ønsker du at opdatere OFPMonitor?
