@@ -2,15 +2,15 @@
 Version = 1.6.0.1
 [\Header]
 [Files]
-OFPM_Chinese_Simplified.lang
-OFPM_Chinese_Traditional.lang
-OFPM_Czech.lang
-OFPM_Dutch.lang
-OFPM_English.lang
-OFPM_French.lang
-OFPM_German.lang
-OFPM_Polish.lang
-OFPM_Russian.lang
-OFPMonitor.exe
-OFPMonitor.exe.manifest
+OFPM_Chinese_Simplified.lang:4096
+OFPM_Chinese_Traditional.lang:4096
+OFPM_Czech.lang:4953
+OFPM_Dutch.lang:4936
+OFPM_English.lang:4867
+OFPM_French.lang:5119
+OFPM_German.lang:5066
+OFPM_Polish.lang:4914
+OFPM_Russian.lang:5008
+OFPMonitor.exe:2328064
+OFPMonitor.exe.manifest:648
 [\Files]
