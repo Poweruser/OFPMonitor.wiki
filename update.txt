@@ -11,6 +11,6 @@ OFPM_French.lang:4973
 OFPM_German.lang:4920
 OFPM_Polish.lang:4768
 OFPM_Russian.lang:4862
-OFPMonitor.exe:2328064
+OFPMonitor.exe:2329600
 OFPMonitor.exe.manifest:626
 [\Files]
