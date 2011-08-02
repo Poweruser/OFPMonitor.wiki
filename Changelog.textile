@@ -1,4 +1,4 @@
-*+Changes from 1.53 to 1.6.0.0:+* (in progress ...)
+*+Changes from 1.53 to 1.6.0.0:+* (2. August 2011)
 
 * changed: the version control, from 1.x to 1.x.y.z
 * changed: when the connection to the irc chat server was lost, reconnection happens within 1 minute with a slightly changed username
