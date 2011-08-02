@@ -1,5 +1,5 @@
 [Header]
-Version = 1.6.0.5
+Version = 1.6.0.0
 [\Header]
 [Files]
 OFPM_Chinese_Simplified.lang:4595
