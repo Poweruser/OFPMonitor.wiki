@@ -8,7 +8,7 @@
 * added: options to control OFPMonitor's bandwidth usage. The lower the settings, the more does OFPMonitor try to avoid redundant and unnecessary queries
 * fixed: OFPMonitor will no longer prevent Windows from Logging off/Shutting down. Needed to exchange the component for the udp socket.
 * fixed: the gui won't freeze anymore when the tcp servers (gamespy master server or irc chat server) do not respond/are not reachable
-* fixed: getting a new server list, when the gamespy master server is not reachable, does not remove empty the server list anymore 
+* fixed: getting a new server list, when the gamespy master server is not reachable, does not empty the server list anymore 
 
 *+Changes from 1.52 to 1.53:+* (9. July 2011)
 
