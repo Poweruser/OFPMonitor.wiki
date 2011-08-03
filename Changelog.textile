@@ -71,7 +71,7 @@ Why didn't anyone report this earlier? I don't bite, talk to me if something doe
 * fixed a bug introduced in v1.27
 
 
-*+Changes from 1.26 to 1.27:+* (4. September 2010, not availabe for d/l)
+*+Changes from 1.26 to 1.27:+* (4. September 2010)
 
 * set the hotkey F5 for refreshing the server list
 * the rows of marked servers in the server list arent framed in color anymore but filled
