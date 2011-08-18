@@ -1,4 +1,4 @@
-*+Changes from 1.6.0.0 to 1.6.0.1+* (in progress ...)
+*+Changes from 1.6.0.0 to 1.6.0.1+* (18. August 2011)
 
 * fixed: after trying to join the irc chat with a nick that is already in use, both chat controls (connect/disconnect) were disabled.
 * fixed: settings dialog didn't show the correct update interval. Affected versions: 1.6.0.0
