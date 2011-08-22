@@ -2,7 +2,5 @@
 Version = 1.6.0.0
 [\Header]
 [Files]
-OFPMonitor_v1.42.rar:637093
-testfile.tmp:1000
+OFPMonitor_v1.6.0.0.rar:803137
 [\Files]
-
