@@ -1,8 +1,10 @@
-*+Changes from 1.6.0.0 to 1.6.0.2:+* (in progress ...)
+*+Changes from 1.6.0.0 to 1.6.0.2:+* (23. August 2011)
 
 * fixed: after trying to join the irc chat with a nick that is already in use, both chat controls (connect/disconnect) were disabled.
 * fixed: settings dialog didn't show the correct update interval. Affected versions: 1.6.0.0
-
+* fixed: if no OFP games were found/set, the current server list could not be queried
+* changed: the updater, to fully work
+* added: missing dll files for the updater (libeay32.dll, libssl32.dll)
 
 *+Changes from 1.53 to 1.6.0.0:+* (2. August 2011)
 
@@ -10,7 +12,7 @@
 * changed: when the connection to the irc chat server was lost, reconnection happens within 1 minute with a slightly changed username
 * added: options to start a local game (sp and mp)
 * added: two new language files. Traditional and simplified chinese. Created by Spring roll.
-* added: new version notification and an auto-updater
+* added: new version notification and an auto-updater (does not work properly in this version)
 * added: options to control OFPMonitor's bandwidth usage. The lower the settings, the more does OFPMonitor try to avoid redundant and unnecessary queries
 * fixed: OFPMonitor will no longer prevent Windows from Logging off/Shutting down. Needed to exchange the component for the udp socket.
 * fixed: the gui won't freeze anymore when the tcp servers (gamespy master server or irc chat server) do not respond/are not reachable
