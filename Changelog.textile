@@ -1,3 +1,8 @@
+*+Changes from 1.6.0.3 to 1.6.x.x:+* (in progress ...)
+
+* fixed: properly disconnecting from the irc server with a quit message
+* added: private chats between users on the same channel
+
 *+Changes from 1.6.0.2 to 1.6.0.3:+* (26. August 2011)
 
 * raised the irc chat timeout limits. for some people ofpmonitor lost the connection/reconnected too frequently
