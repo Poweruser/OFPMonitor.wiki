@@ -7,7 +7,7 @@
 ** +persistent servers:+ are kept in the overall server list, even if they are not online and not in the gamespy's server list anymore. A non-persistent server is dropped from the overall server list on a server list update if those two criteria (not online and not in gamespy's list) are met.
 ** +blocked servers:+ will not be queried and are not shown in the server table.
 * added: a server list editor, in the settings dialog, to easily edit the four classes of servers (watched, favorite, persistent and blocked) and to manually add server addresses. Use Drag&Drop to add a server from the list on the left to one of the classes in the tree view on the right.
-+ updated: language files
+* updated: language files
 
 
 *+Changes from 1.6.0.2 to 1.6.0.3:+* (26. August 2011)
