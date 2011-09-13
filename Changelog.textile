@@ -2,14 +2,21 @@
 
 * fixed: properly disconnecting from the irc server with a quit message
 * added: private chats between users on the same channel
+* added: 3 more classes of servers:
+** +favorite servers:+ are always shown at the top of the server table with the background color yellow, no matter what the filter or sorting settings are.
+** +persistent servers:+ are kept in the overall server list, even if they are not online and not in the gamespy's server list anymore. A non-persistent server is dropped from the overall server list on a server list update if those two criteria (not online and not in gamespy's list) are met.
+** +blocked servers:+ will not be queried and are not shown in the server table.
+* added: a server list editor, in the settings dialog, to easily edit the four classes of servers (watched, favorite, persistent and blocked) and to manually add server addresses. Use Drag&Drop to add a server from the list on the left to one of the classes in the tree view on the right.
++ updated: language files
+
 
 *+Changes from 1.6.0.2 to 1.6.0.3:+* (26. August 2011)
 
-* raised the irc chat timeout limits. for some people ofpmonitor lost the connection/reconnected too frequently
+* raised the irc chat timeout limits. For some people, OFPMonitor lost the connection/reconnected too frequently
 
 *+Changes from 1.6.0.0 to 1.6.0.2:+* (23. August 2011)
 
-* fixed: after trying to join the irc chat with a nick that is already in use, both chat controls (connect/disconnect) were disabled.
+* fixed: after trying to join the IRC chat with a nick that is already in use, both chat controls (connect/disconnect) were disabled.
 * fixed: settings dialog didn't show the correct update interval. Affected versions: 1.6.0.0
 * fixed: if no OFP games were found/set, the current server list could not be queried
 * changed: the updater, to fully work
@@ -17,43 +24,43 @@
 
 *+Changes from 1.53 to 1.6.0.0:+* (2. August 2011)
 
+* fixed: OFPMonitor will no longer prevent Windows from Logging off/Shutting down. Needed to exchange the component for the udp socket.
+* fixed: the gui won't freeze anymore when the tcp servers (gamespy master server or irc chat server) do not respond/are not reachable
+* fixed: getting a new server list, when the gamespy master server is not reachable, does not empty the server list anymore
 * changed: the version control, from 1.x to 1.x.y.z
 * changed: when the connection to the irc chat server was lost, reconnection happens within 1 minute with a slightly changed username
 * added: options to start a local game (sp and mp)
 * added: two new language files. Traditional and simplified chinese. Created by Spring roll.
 * added: new version notification and an auto-updater (does not work properly in this version)
 * added: options to control OFPMonitor's bandwidth usage. The lower the settings, the more does OFPMonitor try to avoid redundant and unnecessary queries
-* fixed: OFPMonitor will no longer prevent Windows from Logging off/Shutting down. Needed to exchange the component for the udp socket.
-* fixed: the gui won't freeze anymore when the tcp servers (gamespy master server or irc chat server) do not respond/are not reachable
-* fixed: getting a new server list, when the gamespy master server is not reachable, does not empty the server list anymore 
 
 *+Changes from 1.52 to 1.53:+* (9. July 2011)
 
-* bugfix: copying a mod-configuration added it to ofp:cwc instead of to the game, the original mod-configuration was assigned to. Affected versions: 1.50, 1.51, 1.52
+* fixed: copying a mod-configuration added it to ofp:cwc instead of to the game, the original mod-configuration was assigned to. Affected versions: 1.50, 1.51, 1.52
 
 *+Changes from 1.51 to 1.52:+* (7. July 2011)
 
-* fixed a bug, where the manual selection of the game exe files from OFP:Res and OFP:CWC was not possible in v1.50 and v1.51, if the windows registry entries of those games were missing or invalid.
+* fixed: the manual selection of the game exe files from OFP:Res and OFP:CWC was not possible in v1.50 and v1.51, if the windows registry entries of those games were missing or invalid.
 
 *+Changes from 1.50 to 1.51:+* (3. July 2011)
 
-* fixed a bug from v1.50 in the mods configuration settings window
+* fixed: a bug from v1.50 in the mods configuration settings window
 
 *+Changes from 1.42 to 1.50:+* (2. July 2011)
 
-* added support for 'ArmA: Cold War Assault' and 'Operation Flashpoint: Cold War Crisis'
-* added a settings dialog for the chat
-* grouped all settings together into one settings dialog, instead of having them scattered all over the application.
-* updated language files
+* added: support for 'ArmA: Cold War Assault' and 'Operation Flashpoint: Cold War Crisis'
+* added: a settings dialog for the chat
+* changed: grouped all settings together into one settings dialog, instead of having them scattered all over the application.
+* updated: language files
 
 *+Changes from 1.41 to 1.42:+* (9. June 2011)
 
-* reduced the required download bandwidth by around 20% by querying for player information only, when the number of players on a server changes, or when the server is selected in the server list
-* added a copy button in the settings window to duplicate a present startup configuration
-* updated language files
-* the chat detects when the connection is interrupted (timeout of 6min; it takes about 5min for the server to remove the old user, connecting earlier would fail with a "nickname already in use" message) and automaticly reconnects
-* complemented the list of code contributors in the info window
-* added an option for playing a mp3 file of a custom notification only once per event or in a loop
+* changed: reduced the required download bandwidth by around 20% by querying for player information only, when the number of players on a server changes, or when the server is selected in the server list
+* added: a copy button in the settings window to duplicate a present startup configuration
+* added: the chat detects when the connection is interrupted (timeout of 6min; it takes about 5min for the server to remove the old user, connecting earlier would fail with a "nickname already in use" message) and automaticly reconnects
+* added: an option for playing a mp3 file of a custom notification only once per event or in a loop
+* updated: complemented the list of code contributors in the info window
+* updated: language files
 
 *+Changes from 1.40 to 1.41:+* (10. May 2011)
 
@@ -62,85 +69,83 @@ Why didn't anyone report this earlier? I don't bite, talk to me if something doe
 
 *+Changes from 1.31 to 1.40:+* (18. April 2011)
 
-* added "Alvo":https://github.com/Alvo 's IRC chat client
-* Some "Equal mods required"-Option stuff:
+* fixed: tray icon survives Windows Explorer (explorer.exe) crashes
+* added: "Alvo":https://github.com/Alvo 's IRC chat client
+* added: Some "Equal mods required"-Option stuff:
 ** added it to the server info box
 ** In the Join submenu (where the mod configurations are listed), there are now two default entries at the top
 *** No mods (starts OFP without the -mod= parameter)
 *** Same mods as the server (starts OFP with the modfolders of the server)
-* updated the language files
-* fixed: tray icon survives Windows Explorer (explorer.exe) crashes
+* updated: language files
+
 
 *+Changes from 1.29 to 1.31:+* (25. November 2010)
 
-* new language files (French, Czech, Polish), and updated other ones
-* added custom notifications. When activated ( F2 ), they play a user selected mp3 file as soon and as long as their filter rules are met, additionally the server(s) which triggered the notification will be marked in the server table with a selected color.
+* added: new language files (French, Czech, Polish), and updated other ones
+* added: custom notifications. When activated ( F2 ), they play a user selected mp3 file as soon and as long as their filter rules are met, additionally the server(s) which triggered the notification will be marked in the server table with a selected color.
 
 *+Changes from 1.28 to 1.29:+*  (29. September 2010)
 
-* launching a second instance of OFPMonitor brings the window of the first one to the front / restores it from the system tray
-* the player name, set last in the settings window, will be remembered
+* added: launching a second instance of OFPMonitor brings the window of the first one to the front / restores it from the system tray
+* added: the player name, set last in the settings window, will be remembered
 
 *+Changes from 1.27 to 1.28:+*  (13. September 2010)
 
-* seperated the player name from the startup configurations
-* player names/profiles will be read from OFP's \Users folder now
-* fixed a bug introduced in v1.27
-
+* fixed: a bug introduced in v1.27
+* changed: seperated the player name from the startup configurations
+* added: player names/profiles will be read from OFP's \Users folder now
 
 *+Changes from 1.26 to 1.27:+* (4. September 2010)
 
-* set the hotkey F5 for refreshing the server list
-* the rows of marked servers in the server list arent framed in color anymore but filled
-* startup configurations can be edited now
-* before OFP is started, OFPMonitor checks, if there's already a player on the server with the same name. If one is found, it asks the user whether he wants to continue or not. This should prevent some players from accidently joining a server twice
-* for servers that use the "equalModRequired" option, only valid startup configurations are selectable in the "Join" menu. To see which mods such a server uses, right click it in the list and select "Mods"
+* changed: the rows of marked servers in the server list arent framed in color anymore but filled
+* changed: for servers that use the "equalModRequired" option, only valid startup configurations are selectable in the "Join" menu. To see which mods such a server uses, right click it in the list and select "Mods"
+* added: set the hotkey F5 for refreshing the server list
+* added: startup configurations can be edited now
+* added: before OFP is started, OFPMonitor checks, if there's already a player on the server with the same name. If one is found, it asks the user whether he wants to continue or not. This should prevent some players from accidently joining a server twice
 
 *+Changes from 1.25 to 1.26:+*  (27. July 2010)
 
-* added a splitter between the player and the server table, which can be used to resize them vertically
-* fixed a possible crash at a string to double conversion, because of sometimes incomplete information in the received query answer, about the 27th player. 
+* fixed: a possible crash at a string to double conversion, because of sometimes incomplete information in the received query answer, about the 27th player. 
   +Notice:+ 
 BiS's OFP:Resistance Dedicated server only sends back information about the first 27 players on the server, any additional players are totally ignored and not listed in the query answer. Therefore I sadly have to annouce that OFPMonitor will not be able to display all players, if there are more than 27 on a server.  :(
+* added: a splitter between the player and the server table, which can be used to resize them vertically
 
 *+Changes from 1.23 to 1.25:+*  (23. June 2010)
 
-* additional language files: Russian and Dutch
-* minor adjustedments to the gui to fit the new language files
-* added the auto-join feature (when set to do so, OFPMonitor launches OFP when the game ends)
-* game duration is shown now (server table, in the status column). Works only for games that were started while OFPMonitor was already running.
+* changed: minor adjustedments to the gui to fit the new language files
+* added: additional language files, Russian and Dutch
+* added: the auto-join feature (when set to do so, OFPMonitor launches OFP when the game ends)
+* added: game duration is shown now (server table, in the status column). Works only for games that were started while OFPMonitor was already running.
 
 *+Changes from 1.22 to 1.23:+*
 
-* watched servers will be remembered
+* added: watched servers will be remembered
 
 *+Changes from 1.2 to 1.22:+*
 
-* fixed a possible issue on multicore cpus, where the "Join" entry was deactivated right after start, 
+* fixed: a possible issue on multicore cpus, where the "Join" entry was deactivated right after start, 
   even though the exe file and mods were set up correctly
-* fixed possible crashes at string to integer conversions, because of corrupted query answers
+* fixed: possible crashes at string to integer conversions, because of corrupted query answers
 
 *+Changes from 1.12 to 1.2:+*
 
-* language files support ( OFPM_*.lang ), an english and a german file come with it
-* some bugfixes at settings window
-* rearranged some gui elements (Filters section and settings window)
-* the charset from the font selection window sometimes wasn`t set correctly
-
-
+* fixed: some bugfixes at settings window
+* fixed: the charset from the font selection window sometimes wasn`t set correctly
+* changed: rearranged some gui elements (Filters section and settings window)
+* added: language files support ( OFPM_*.lang ), an english and a german file come with it
 
 *+Changes from 1.1 to 1.12:+*
 
 p((. This update is mainly a cosmetic one and addresses two requests: 
- - resizable window
- - custom fonts
+* resizable window
+* custom fonts
 
-* Increased the font size on the main window from 8 to 10
-* reduced the required download bandwidth a bit by querying empty servers only every second turn
-* Added a font selection dialog (in the menu bar), 
+* changed: Increased the font size on the main window from 8 to 10
+* changed: reduced the required download bandwidth a bit by querying empty servers only every second turn
+* added: a font selection dialog (in the menu bar), 
   for setting a custom font/style/size/charset in the server and player tables
-* The main window is resizeable now. The 2 tables will be automaticly resized accordingly
-* Further settings will be written to the ofpmonitor.ini and loaded from there on next start:
+* added: The main window is resizeable now. The 2 tables will be automaticly resized accordingly
+* added: Further settings will be written to the ofpmonitor.ini and loaded from there on next start:
 ** window position and size
 ** for each table column, the ratio `column width`:`table width`
 ** filter settings
@@ -149,7 +154,8 @@ p((. This update is mainly a cosmetic one and addresses two requests:
 
 *+Changes from 1.05 to 1.1:+*
 
-* Added a tray icon
-* Added winXP style controls, when using the XP dektop design
-* Built the essential code of gslist, that gets the server list, into OFPMonitor.
+* First public version
+* changed: Built the essential code of gslist, that gets the server list, into OFPMonitor.
   The files "gslist.exe" and "gslist-out.gsl" are not required anymore
+* added: a tray icon
+* added: WinXP style controls, when using the XP dektop design
