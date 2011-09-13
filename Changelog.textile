@@ -1,6 +1,7 @@
-*+Changes from 1.6.0.3 to 1.6.x.x:+* (in progress ...)
+*+Changes from 1.6.0.3 to 1.6.1.0:+* (14. September 2011)
 
 * fixed: properly disconnecting from the irc server with a quit message
+* changed: using correct channel name in the settings from now on, i.e. _#operationflashpoint1_ instead of _operationflashpoint1_
 * added: private chats between users on the same channel
 * added: 3 more classes of servers:
 ** +favorite servers:+ are always shown at the top of the server table with the background color yellow, no matter what the filter or sorting settings are.
