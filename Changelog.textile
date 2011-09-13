@@ -31,7 +31,7 @@
 * changed: when the connection to the irc chat server was lost, reconnection happens within 1 minute with a slightly changed username
 * added: options to start a local game (sp and mp)
 * added: two new language files. Traditional and simplified chinese. Created by Spring roll.
-* added: new version notification and an auto-updater (does not work properly in this version)
+* added: new version notification and an auto-updater (*EDIT:* does not work properly in this version)
 * added: options to control OFPMonitor's bandwidth usage. The lower the settings, the more does OFPMonitor try to avoid redundant and unnecessary queries
 
 *+Changes from 1.52 to 1.53:+* (9. July 2011)
