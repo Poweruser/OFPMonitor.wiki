@@ -1,7 +1,7 @@
 !https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_JoinSameMod.png!
 
 
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsGeneral.png!
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.6.1.0_SettingsGeneral.png!
 
 
 !https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsGames.png!
@@ -10,10 +10,13 @@
 !https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsMods.png!
 
 
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.6.1.0_SettingsServerList.png!
+
+
 !https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsNotifications.png!
 
 
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsChat.png!
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.6.1.0_SettingsChat.png!
 
 
 !https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.40_4.png!
