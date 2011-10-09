@@ -1,9 +1,11 @@
 *+Changes from 1.6.1.0 to 1.6.1.x:+* (in progress ...)
 
+* fixed: elapsed status times aren't lost on a server list update anymore
 * added: showing elapsed time for waiting*, briefing and debriefing states (* your locally passed time, not the server's)
 * added: Options to control the game process
 ** Auto green-up in the briefing: OFPMonitor clicks the "I'm ready" button on the briefing screen by simulating a 'Enter' key stroke. Note: Do not change the default control focus in the game for this to work.
 ** Restoring the game from the taskbar on a certain server status change
+* updated: language files
 
 *+Changes from 1.6.0.3 to 1.6.1.0:+* (14. September 2011)
 
