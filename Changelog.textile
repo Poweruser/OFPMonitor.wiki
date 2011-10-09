@@ -1,4 +1,4 @@
-*+Changes from 1.6.1.0 to 1.6.1.x:+* (in progress ...)
+*+Changes from 1.6.1.0 to 1.6.2.0:+* (9. October 2011)
 
 * fixed: elapsed status times aren't lost on a server list update anymore
 * added: showing elapsed time for waiting*, briefing and debriefing states (* your locally passed time, not the server's)
