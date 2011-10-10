@@ -22,8 +22,6 @@ The audio file of a notification rule is played and repeated as long as the cust
 1. Start OFP and join the server you want to play on
 2. In OFPMonitor select the Tab "Automation". There set the OFP process you joined with and the server you have joined.
 3. Check the box "Automatic confirmation in briefing" and adjust it's settings if necessary
-
-Notes: 
 * The setup you've done in the Automation tab remains active until you disable it or you close the selected process.
 * OFPMonitor clicks the "I'm ready" button in OFP by pressing 'Return' for you. This only works if you maintain the default control focus in the briefing on the "I'm ready" button.
 
