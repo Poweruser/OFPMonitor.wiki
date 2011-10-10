@@ -12,8 +12,18 @@ The audio file of a notification rule is played and repeated as long as the cust
 *+Using the chat (since v1.40):+*
 
 * The default IRC server that is used is: irc.freenode.net:6666 channel: #operationflashpoint1
-* The server does not accept every nick name as it is. Allowed characters for nick names are a-z, A-Z, 0-9 and these: - [ ] ^  everything else will be replaced by an underscore (_).
-* If you want to use a different server for your group or squad you can set one in the configuration file OFPMonitor.ini (in the same folder as the Exe file) in the section  [ChatSettings]  ...  [\ChatSettings]. But note that OFPMonitor is no universal IRC chat client, so it probably won't work with any server. Especially not when the server is expecting a with SSL secured connection or something else special.
+* The server does not accept every nick name as it is. Allowed characters for nick names are a-z, A-Z, 0-9 and these: - [ ] ^ |  everything else will be replaced by an underscore (_).
+* Note that OFPMonitor is no universal IRC chat client, so it probably won't work with any server. Especially not when the server is expecting a with SSL secured connection or something else special.
 * If you have trouble displaying cyrillic letters in the chat even when setting the font script to "Cyrillic/Russian" in the font settings dialog (Mainmenu -> Font), then remove the file OFPMonitor.exe.manifest and restart OFPMonitor.
 * To mute certain users in the chat, left click their name in the list on the right while pressing the ALT key. To unmute them again, do the same.
+
+*+Setting up Auto green-up (since v1.6.2.0):+*
+
+1. Start OFP and join the server you want to play on
+2. In OFPMonitor select the Tab "Automation". There set the OFP process you joined with and the server you have joined.
+3. Check the box "Automatic confirmation in briefing" and adjust it's settings if necessary
+
+Notes: 
+* The setup you've done in the Automation tab remains active until you disable it or you close the selected process.
+* OFPMonitor clicks the "I'm ready" button in OFP by pressing 'Return' for you. This only works if you maintain the default control focus in the briefing on the "I'm ready" button.
 
