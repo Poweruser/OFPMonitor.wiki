@@ -1,4 +1,4 @@
-*+Changes from 1.6.2.0 to 1.6.2.1:+* (in progress...)
+*+Changes from 1.6.2.0 to 1.6.2.1:+* (14. October 2011)
 
 * fixed: handling of player names with leading/ending blank spaces
 * fixed: various settings stuff around the recently added automation (auto-greenup & restore game) options
