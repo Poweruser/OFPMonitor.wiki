@@ -1,3 +1,9 @@
+*+Changes from 1.6.1.0 to 1.6.2.1:+* (in progress...)
+
+* fixed: handling of player names with leading/ending blank spaces
+* fixed: various settings stuff around the recently added automation (auto-greenup & restore game) options
+* added: automation settings are written to the settings file 
+
 *+Changes from 1.6.1.0 to 1.6.2.0:+* (9. October 2011)
 
 * fixed: elapsed status times aren't lost on a server list update anymore
