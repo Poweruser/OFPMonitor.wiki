@@ -1,6 +1,9 @@
-*+Changes from 1.6.2.1 to 1.6.2.2:+* (in progress...)
+*+Changes from 1.6.2.1 to 1.6.2.2:+* (25. November 2011)
 
+* fixed: in some cases the OFP process wasn't correctly detected and therefore not shown
+* fixed: a set auto-join isn't removed on a server list update anymore
 * fixed: finally got the OK button of the font settings dialog to work
+* added: default mod entry "No mods" for local games
 * updated: language files
 
 *+Changes from 1.6.2.0 to 1.6.2.1:+* (14. October 2011)
