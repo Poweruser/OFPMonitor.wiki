@@ -1,4 +1,4 @@
-*+Changes from 1.6.2.2 to 1.6.2.3:+* (in progress...)
+*+Changes from 1.6.2.2 to 1.6.2.3:+* (27. November 2011)
 
 * fixed: not responding servers were not queried again. Affected version: 1.6.2.2
 * fixed: context menues of the chat input and output fields work again. 
