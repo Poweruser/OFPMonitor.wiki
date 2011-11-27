@@ -4,7 +4,7 @@ Current version:  v1.6.2.2
 [[Downloads|http://github.com/Poweruser/OFPMonitor/downloads]]
 Available language files: English, German, Russian, Dutch, Czech, French, Polish, Chinese
 
-*"The How-to guide":https://github.com/Poweruser/OFPMonitor/wiki/The-'How-To'--guide*
+"The How-to guide":https://github.com/Poweruser/OFPMonitor/wiki/The-'How-To'--guide
 "Screenshots":http://wiki.github.com/Poweruser/OFPMonitor/screenshots
 "The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/changelog
 "Suggestions, comments, or encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/contact
