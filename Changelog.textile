@@ -1,3 +1,11 @@
+*+Changes from 1.6.2.2 to 1.6.2.3:+* (in progress...)
+
+* fixed: not responding servers were not queried again. Affected version: 1.6.2.2
+* fixed: context menues of the chat input and output fields work again. 
+It broke with the introduction of private chats. Affected versions: 1.6.1.0 - 1.6.2.2
+* changed: raised the number of timeouts, a server can have before it is reset, a bit
+* changed: while a server is not responding, its ping (last measured one) won't be shown
+
 *+Changes from 1.6.2.1 to 1.6.2.2:+* (25. November 2011)
 
 * fixed: in some cases the OFP process wasn't correctly detected and therefore not shown
