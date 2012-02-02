@@ -1,7 +1,7 @@
 *+Changes from 1.6.2.3 to 1.6.3.0:+* (in progress ...)
 
 * fixed: disabling "repeat" for custom notifications didn't work
-* fixed: the join/mods/watch context menu didn't work for servers that have more than ten mod-folders loaded
+* fixed: the join/mods/watch context menu didn't show for servers that have more than ten mod-folders loaded
 * changed: sounds for watched servers aren't packed into the executable file anymore, but are separate now in the subdirectory \sound
 * added: volume control of the sounds played for watched servers
 
