@@ -1,13 +1,14 @@
 *+Changes from 1.6.2.3 to 1.6.3.0:+* (in progress ...)
 
 * fixed: disabling "repeat" for custom notifications didn't work
+* fixed: the join/mods/watch context menu didn't work for servers that have more than ten mod-folders loaded
 * changed: sounds for watched servers aren't packed into the executable file anymore, but are separate now in the subdirectory \sound
 * added: volume control of the sounds played for watched servers
 
 *+Changes from 1.6.2.2 to 1.6.2.3:+* (27. November 2011)
 
 * fixed: not responding servers were not queried again. Affected version: 1.6.2.2
-* fixed: context menues of the chat input and output fields work again. 
+* fixed: context menus of the chat input and output fields work again. 
 It broke with the introduction of private chats. Affected versions: 1.6.1.0 - 1.6.2.2
 * changed: raised the number of timeouts, a server can have before it is reset, a bit
 * changed: while a server is not responding, its ping (last measured one) won't be shown
