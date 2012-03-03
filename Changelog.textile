@@ -2,8 +2,10 @@
 
 * fixed: disabling "repeat" for custom notifications didn't work
 * fixed: the join/mods/watch context menu didn't show for servers that have more than ten mod-folders loaded
-* changed: sounds for watched servers aren't packed into the executable file anymore, but are separate now in the subdirectory \sound
-* added: volume control of the sounds played for watched servers
+* changed: the automation settings 'Automatic Confirmation' and 'Restore Game' stay checked, if they are selected, but it still requires a process and server to be set for it to work
+* added: auto-detection and -selection of the process and server (if unambiguous) in the automation section
+* added: sounds for watched servers are customizable now. Just replace them in the subdirectory \sound . mp3-files are supported too (i.e. 'playing.mp3') and are prefered over wav-files, if present. 
+* added: volume control for the sounds played for watched servers
 
 *+Changes from 1.6.2.2 to 1.6.2.3:+* (27. November 2011)
 
