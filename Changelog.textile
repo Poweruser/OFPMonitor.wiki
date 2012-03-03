@@ -1,4 +1,4 @@
-*+Changes from 1.6.2.3 to 1.6.3.0:+* (in progress ...)
+*+Changes from 1.6.2.3 to 1.6.3.0:+* (3. March 2012)
 
 * fixed: disabling "repeat" for custom notifications didn't work
 * fixed: the join/mods/watch context menu didn't show for servers that have more than ten mod-folders loaded
