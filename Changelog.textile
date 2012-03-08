@@ -1,3 +1,7 @@
+*+Changes from 1.6.3.0 to 1.6.3.1:+* (in progress...)
+
+* fixed: if no DirectShow filter, that supports multichannel volume control of wave sounds, were installed, the sounds for watched servers were cut off right after playback start
+
 *+Changes from 1.6.2.3 to 1.6.3.0:+* (3. March 2012)
 
 * fixed: disabling "repeat" for custom notifications didn't work
