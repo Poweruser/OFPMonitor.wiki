@@ -2,7 +2,7 @@
 
 ** F2 : Toggling the custom notifications ON/OFF
 ** F3 : Toggling 'always on top' ON/OFF  (since 1.7.0.0)
-** F5 : Refreshing the server list from gamespy
+** F5 : Getting a server list update from gamespy
 
 *+Setting up custom nofifications (since v1.31):+*
 
