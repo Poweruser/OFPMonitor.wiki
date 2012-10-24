@@ -1,6 +1,12 @@
+*+Hotkeys:+*
+
+** F2 : Toggling the custom notifications ON/OFF
+** F3 : Toggling 'always on top' ON/OFF
+** F5 : Refreshing the server list from gamespy
+
 *+Setting up custom nofifications (since v1.31):+*
 
-* Open the notifications settings windows (Mainmenu → Notifications → Settings) 
+* Open the notifications settings windows (Mainmenu → Settings → Notifications) 
 ## Enter a name for the notification rule
 ## In the filters groupbox, select the case in which you want to be notified. For the mission, server and player name filter you can set multiple filter strings, each one in a new line. The name filters perform inclusion tests and resolve to true when at least one of the strings matches.
 ## If you want OFPMonitor to play an audio file, when a matching server has been found, then select one in the MP3 file format by clicking on "Browse...". In the left bottom corner you can set the playback volume, the start position and the end position. By clicking on the Play button you can preview your audio settings.
