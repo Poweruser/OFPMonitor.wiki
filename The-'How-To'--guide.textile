@@ -18,7 +18,7 @@ The audio file of a notification rule is played and repeated as long as the cust
 *+Using the chat (since v1.40):+*
 
 * The default IRC server that is used is: irc.freenode.net:6666 channel: #operationflashpoint1
-* The server does not accept every nick name as it is. Allowed characters for nick names are a-z, A-Z, 0-9 and these: - [ ] ^ |  everything else will be replaced by an underscore (_).
+* The server does not accept every nick name as it is. Allowed characters for nick names are a-z, A-Z, 0-9 and these: - [ ] { } ^ |  everything else will be replaced by an underscore (_).
 * Note that OFPMonitor is no universal IRC chat client, so it probably won't work with any server. Especially not when the server is expecting a with SSL secured connection or something else special.
 * If you have trouble displaying cyrillic letters in the chat even when setting the font script to "Cyrillic/Russian" in the font settings dialog (Mainmenu -> Font), then remove the file OFPMonitor.exe.manifest and restart OFPMonitor.
 * To mute certain users in the chat, left click their name in the list on the right while pressing the ALT key. To unmute them again, do the same.
