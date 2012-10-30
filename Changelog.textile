@@ -6,6 +6,7 @@
 ** status of the custom notifications (ON blue/OFF grey)
 ** bandwidth usage per query round
 ** always on top setting (ON blue vertical/OFF grey horizontal)
+* added: filtering for exclusions: If a filter string (when filtering for server, mission and player names) starts with a ! (i.e: !corridor) then all servers, which match this filter string (i.e: corridor), do not pass the current filter. Exclusion filters are stronger than inclusion filters.
 * changed: Major rewrite of the program into a object orientated design
 * changed: the server list editor is one table now, instead of a list and a tree view. By clicking the appropriate cells in the settings columns (the four ones with the icons) you can toggle those settings for each server. The icons mean:
 ** star: favorite server (always displayed in the server table on top)
