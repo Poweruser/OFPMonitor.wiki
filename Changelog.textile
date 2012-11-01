@@ -12,7 +12,7 @@
 ** star: favorite server (always displayed in the server table on top)
 ** magnifying glass: watched server (sounds are played when status changes)
 ** lock: persistent server (is not removed from the server list on a refresh, when its offline)
-** not allowed sign: blocked server (is not queried and not displayed in the server table
+** not allowed sign: blocked server (is not queried and not displayed in the server table)
 * fixed: changing the current working directory via the 'Select File' dialogs does not affect the loading and saving of external files (settings, language and sound files) anymore 
 * fixed: if no DirectShow filter, that supports multichannel volume control of wave sounds, were installed, the sounds for watched servers were cut off right after playback start
 * updated: language files
