@@ -4,6 +4,8 @@
 
 *+Changes from 1.6.3.0 to 1.7.0.0:+* (1. November 2012)
 
+*+NOTICE:+* Version 1.7.0.0 is not based upon version 1.6.3.0. It is a rewrite and therefore a totally different program code
+
 * added: always on top feature (hotkey: F3)
 * added: four icons in the statusbar, which display some of the current settings:
 ** sound volume for the watch sounds
