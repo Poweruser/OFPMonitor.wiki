@@ -1,3 +1,7 @@
+*+Changes from 1.7.0.0 to 1.7.0.1:+* (in progress ...)
+
+* fixed: the last used profile names weren't correctly parsed from the settings file
+
 *+Changes from 1.6.3.0 to 1.7.0.0:+* (1. November 2012)
 
 * added: always on top feature (hotkey: F3)
