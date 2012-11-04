@@ -1,6 +1,6 @@
 [Header]
-Version = 1.7.0.0
+Version = 1.7.0.1
 [\Header]
 [Files]
-OFPMonitor_v1.7.0.0.rar:1512993
+OFPMonitor_v1.7.0.1.rar:1514639
 [\Files]
