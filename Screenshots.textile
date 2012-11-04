@@ -1,28 +1,13 @@
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_JoinSameMod.png!
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1701_join.png!
 
 
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.6.1.0_SettingsGeneral.png!
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1701_SettingsGeneral.png!
 
 
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsGames.png!
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1701_SettingsGames.png!
 
 
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsMods.png!
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1701_SettingsMods.png!
 
 
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.6.1.0_SettingsServerList.png!
-
-
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.53_SettingsNotifications.png!
-
-
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.6.1.0_SettingsChat.png!
-
-
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.40_4.png!
-
-
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.40_5.png!
-
-
-!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1.40_7.png!
+!https://github.com/Poweruser/OFPMonitor/wiki/ofpm1701_servereditor.png!
