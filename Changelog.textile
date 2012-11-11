@@ -7,6 +7,14 @@
 
 *+NOTICE:+* Version 1.7.0.0 is not based upon version 1.6.3.0. It is a rewrite and therefore a totally different program code
 
+* fixed: changing the current working directory via the 'Select File' dialogs does not affect the loading and saving of external files (settings, language and sound files) anymore 
+* fixed: if no DirectShow filter, that supports multichannel volume control of wave sounds, were installed, the sounds for watched servers were cut off right after playback start
+* changed: Major rewrite of the program into a object orientated design (this might have fixed lots of minor issues, but may introduce new ones too. Please report all bugs you find.)
+* changed: the server list editor is one table now, instead of a list and a tree view. By clicking the appropriate cells in the settings columns (the four ones with the icons) you can toggle those settings for each server. The icons mean:
+** star: favorite server (always displayed in the server table on top)
+** magnifying glass: watched server (sounds are played when status changes)
+** lock: persistent server (is not removed from the server list on a refresh, when its offline)
+** not allowed sign: blocked server (is not queried and not displayed in the server table)
 * added: always on top feature (hotkey: F3)
 * added: four icons in the statusbar, which display some of the current settings:
 ** sound volume for the watch sounds
@@ -14,14 +22,6 @@
 ** bandwidth usage per query round
 ** always on top setting (ON blue vertical/OFF grey horizontal)
 * added: filtering for exclusions: If a filter string (when filtering for server, mission and player names) starts with a ! (i.e: !corridor) then all servers, which match this filter string (i.e: corridor), do not pass the current filter. Exclusion filters are stronger than inclusion filters.
-* changed: Major rewrite of the program into a object orientated design (this might have fixed lots of minor issues, but may introduce new ones too. Please report all bugs you find.)
-* changed: the server list editor is one table now, instead of a list and a tree view. By clicking the appropriate cells in the settings columns (the four ones with the icons) you can toggle those settings for each server. The icons mean:
-** star: favorite server (always displayed in the server table on top)
-** magnifying glass: watched server (sounds are played when status changes)
-** lock: persistent server (is not removed from the server list on a refresh, when its offline)
-** not allowed sign: blocked server (is not queried and not displayed in the server table)
-* fixed: changing the current working directory via the 'Select File' dialogs does not affect the loading and saving of external files (settings, language and sound files) anymore 
-* fixed: if no DirectShow filter, that supports multichannel volume control of wave sounds, were installed, the sounds for watched servers were cut off right after playback start
 * updated: language files
 
 *+Changes from 1.6.2.3 to 1.6.3.0:+* (3. March 2012)
