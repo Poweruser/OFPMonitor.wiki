@@ -1,3 +1,7 @@
+*+Changes from 1.7.0.1 to 1.7.0.2:+* (in progress ...)
+
+* fixed: in the settings dialog, the caption for the volume control is wrong.
+
 *+Changes from 1.7.0.0 to 1.7.0.1:+* (4. November 2012)
 
 * fixed: the last used profile names weren't correctly parsed from the settings file
