@@ -18,9 +18,9 @@
 * added: always on top feature (hotkey: F3)
 * added: four icons in the statusbar, which display some of the current settings:
 ** sound volume for the watch sounds
-** status of the custom notifications (ON blue/OFF grey)
+** status of the custom notifications (ON blue/OFF gray)
 ** bandwidth usage per query round
-** always on top setting (ON blue vertical/OFF grey horizontal)
+** always on top setting (ON blue vertical/OFF gray horizontal)
 * added: filtering for exclusions: If a filter string (when filtering for server, mission and player names) starts with a ! (i.e: !corridor) then all servers, which match this filter string (i.e: corridor), do not pass the current filter. Exclusion filters are stronger than inclusion filters.
 * updated: language files
 
