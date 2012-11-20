@@ -1,6 +1,7 @@
 *+Changes from 1.7.0.1 to 1.7.0.2:+* (in progress ...)
 
 * fixed: in the settings dialog, the caption for the volume control is wrong.
+* fixed: when starting a local game without mods, the selected profile name wasn't used
 * updated: russian language file
 
 *+Changes from 1.7.0.0 to 1.7.0.1:+* (4. November 2012)
