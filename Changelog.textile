@@ -1,3 +1,7 @@
+*+Changes from 1.7.0.2 to 1.7.0.3:+* (in progress ...)
+
+* fixed: auto-join didn't work, because it wasn't implemented. Oh well
+
 *+Changes from 1.7.0.1 to 1.7.0.2:+* (25. November 2012)
 
 * fixed: in the settings dialog, the caption for the volume control is wrong.
