@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!DOCTYPE squad SYSTEM "squad.dtd">
+<squad nick="OFPMonitor">
+	<name>OFPMonitor</name>
+	<email>poweruser.rs@hotmail.com</email>
+	<web>https://github.com/Poweruser/OFPMonitor/</web>
+	<picture></picture>
+	<title>Keeping OFP alive since 2010</title>
+	<member id="3469487" nick="Poweruser">
+		<name>Poweruser</name>
+		<email>poweruser.rs@hotmail.com</email>
+		<icq></icq>
+		<remark>I'm using the power, and what do you do?</remark>
+	</member>
+</squad>
