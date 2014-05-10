@@ -2,5 +2,5 @@
 Version = 1.7.0.2
 [\Header]
 [Files]
-___NOTE: Manual update required! at https://github.com/Poweruser/OFPMonitor/releases  ___
+___NOTE: Manual update required! at https://github.com/Poweruser/OFPMonitor/releases  ___:0
 [\Files]
