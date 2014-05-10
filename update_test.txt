@@ -2,5 +2,5 @@
 Version = 1.7.0.2
 [\Header]
 [Files]
-Manual update required! at  github.com/Poweruser/OFPMonitor/releases   :0
+_MANUAL_UPDATE_REQUIRED_:0
 [\Files]
