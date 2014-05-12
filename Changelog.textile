@@ -1,6 +1,9 @@
-*+Changes from 1.7.0.2 to 1.7.0.3:+* (in progress ...)
+
+*+Changes from 1.7.0.2 to 1.7.0.3:+* (13. May 2014)
 
 * fixed: auto-join didn't work, because it wasn't implemented. Oh well
+* fixed: only unique player names are listed in the player table now
+* changed: I had to change to download location where the auto-updater was looking for an update. GitHub deprecated the repositories downloads page, and I cant upload files there anymore. Updating from 1.7.0.2 or previous versions, has to be done manually now. From this version on it will work automatically again.
 
 *+Changes from 1.7.0.1 to 1.7.0.2:+* (25. November 2012)
 
