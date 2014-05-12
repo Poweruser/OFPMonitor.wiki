@@ -1,6 +1,6 @@
 Welcome to the OFPMonitor wiki!
 
-**["All Downloads":https://github.com/Poweruser/OFPMonitor/wiki/Downloads]**    **|**    **["Latest Version":https://github.com/Poweruser/OFPMonitor/releases/latest]**
+**["All Downloads":https://github.com/Poweruser/OFPMonitor/releases]**    **|**    **["Latest Version":https://github.com/Poweruser/OFPMonitor/releases/latest]**
 Available language files: English, German, Russian, Dutch, Czech, French, Polish, Chinese
 
 "The How-to guide":https://github.com/Poweruser/OFPMonitor/wiki/The-'How-To'--guide
