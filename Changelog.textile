@@ -1,3 +1,6 @@
+*+Changes from 1.7.0.3:+* (in progress ...)
+
+* changed: Checking for updates of OFPMonitor is now enabled by default
 
 *+Changes from 1.7.0.2 to 1.7.0.3:+* (13. May 2014)
 
