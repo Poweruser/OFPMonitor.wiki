@@ -3,6 +3,7 @@
 * fixed: a possible application crash when removing servers in the settings window
 * changed: Checking for updates of OFPMonitor is now enabled by default
 * added: The server list can be exported as hosts.txt file now, in the settings window (Settings -> Servers)
+* added: "Fwatch":http://ofp-faguss.com/fwatch is selectable now in the 'Open file dialogs', when setting a game's executable 
 * added: Support for PowerServer, my custom master server. (see: "https://github.com/Poweruser/PowerServer":https://github.com/Poweruser/PowerServer). This includes:
 ** automatic downloading of all approved community hosted master server domains at start
 ** managing of community master server domains (add/remove)
