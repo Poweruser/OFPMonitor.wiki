@@ -1,3 +1,8 @@
+*+Changes from 1.7.1.1:+* (in progress ...)
+
+* fixed: If the chat nickname was not irc-conform, the wrong one was used for certain checks
+* added: When OFPMonitor is not the current active window and you receive a message in the irc chat, then you get notified about the new message in a balloon notification at the tray icon
+
 *+Changes from 1.7.1.0 to 1.7.1.1:+* (23. May 2014)
 
 * fixed: memory access error messages could pop up, after yet again removing servers in the settings window and then readding them by querying the master servers
