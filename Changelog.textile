@@ -1,4 +1,4 @@
-*+Changes from 1.7.1.1:+* (in progress ...)
+*+Changes from 1.7.1.1 to 1.7.1.2:+* (26. May 2014)
 
 * fixed: If the chat nickname was not irc-conform, the wrong one was used for certain checks
 * fixed: Sorting of the server and player table. The server table could not be sorted by the server names, and the player table behaved strangely (Affected versions: 1.7.1.0 - 1.7.1.1)
