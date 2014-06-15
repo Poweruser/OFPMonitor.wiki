@@ -1,3 +1,8 @@
+*+Changes from 1.7.1.2 to 1.7.1.3:+* (in progress...)
+
+* fixed: the main menu button "Server list" was not registered with the language files
+* updated: russian language file (translations of the new gui elements added in 1.7.1.0 and a few corrections)
+
 *+Changes from 1.7.1.1 to 1.7.1.2:+* (26. May 2014)
 
 * fixed: If the chat nickname was not irc-conform, the wrong one was used for certain checks
