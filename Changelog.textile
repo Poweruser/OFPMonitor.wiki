@@ -1,4 +1,4 @@
-*+Changes from 1.7.1.2 to 1.7.1.3:+* (in progress...)
+*+Changes from 1.7.1.2 to 1.7.1.3:+* (20. June 2014)
 
 * fixed: the main menu button "Server list", and the settings button "Export to file..." were not registered with the language files
 * fixed: removed the 3 lines limit in the chat's input text box. If more text was copy-pasted into it, the gui could freeze. The message length is limited to 450 characters, if you enter more than that, the message is capped
