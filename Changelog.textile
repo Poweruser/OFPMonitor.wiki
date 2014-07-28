@@ -1,3 +1,9 @@
+*+Changes from 1.7.1.3 to 1.7.2.0:+* (in progress ...)
+
+* fixed: updated to Indy 10 r5161 (currently latest snapshot), which uses the latest official library of OpenSSL. The previous version of Indy, that OFPMonitor was using, came along with a custom edition of the OpenSSL library. This was causing conflicts with other programs, when a wrong library version was loaded
+* fixed: Reading the correct game version when using Fwatch
+* changed: disabled querying of the GameSpy masterserver, as it is not available anymore
+
 *+Changes from 1.7.1.2 to 1.7.1.3:+* (20. June 2014)
 
 * fixed: the main menu button "Server list", and the settings button "Export to file..." were not registered with the language files
