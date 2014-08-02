@@ -4,6 +4,7 @@
 * added: automated detection of the Steam version of ArmA:ColdWarAssault if it was installed to the default sub-location
 (..\SteamApps\common\ARMA Cold War Assault) that Steam suggests
 * added: Overwriting of the hardcoded masterserver address in the process memory of OFP:Res 1.96 and ArmA:CWA 1.99. This does bring the ingame browser back to life, as "PowerServer":https://github.com/Poweruser/PowerServer supports GameSpy's EncType2 server list encoding since v1.1
+* added: chat settings for optional notifications on incoming chat messages
 
 
 *+Changes from 1.7.1.3 to 1.7.2.0:+* (28. July 2014)
