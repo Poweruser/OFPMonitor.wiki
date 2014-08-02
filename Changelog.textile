@@ -1,4 +1,4 @@
-*+Changes from 1.7.2.0 to 1.7.2.1:+* (in progress ...)
+*+Changes from 1.7.2.0 to 1.7.3.0:+* (in progress ...)
 
 * fixed: No server list was queried on the very first run of the application, as the querying happened before the master server list was downloaded
 * changed: the delay for the automated confirmation in a briefing can be changed in 5s intervals now instead of 10s
