@@ -1,6 +1,7 @@
-*+Changes from 1.7.3.0 to 1.7.3.1:+* (in progress ...)
+*+Changes from 1.7.3.0 to 1.7.3.1:+* (6. August 2014)
 
 * fixed: frequent connection loses in the irc chat, when other users were fluently chatting but not oneself
+* fixed: starting the game as a local server (multiplayer mode) via the 'Local Game' dialog did not work when no mod configuration was selected. The game would simply start to the main menu then.
 * added: new spanish language file, translated by Leo [TuPaS]
 
 *+Changes from 1.7.2.0 to 1.7.3.0:+* (3. August 2014)
