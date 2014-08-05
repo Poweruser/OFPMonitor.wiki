@@ -1,3 +1,7 @@
+*+Changes from 1.7.3.0 to 1.7.3.1:+* (in progress ...)
+
+* added: new spanish language file, translated by Leo [TuPaS]
+
 *+Changes from 1.7.2.0 to 1.7.3.0:+* (3. August 2014)
 
 * fixed: No server list was queried on the very first run of the application, as the querying happened before the master server list was downloaded
