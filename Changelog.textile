@@ -1,3 +1,7 @@
+*+Changes from 1.7.3.1 to 1.7.3.2:+* (in progress...)
+
+* updated: russian language file
+
 *+Changes from 1.7.3.0 to 1.7.3.1:+* (6. August 2014)
 
 * fixed: frequent connection loses in the irc chat, when other users were fluently chatting but not oneself
