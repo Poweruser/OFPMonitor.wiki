@@ -1,6 +1,11 @@
 *+Changes from 1.7.3.1 to 1.7.3.2:+* (in progress...)
 
+* fixed: handling of missing access permissions at various locations, like write access for files and directories
+* fixed: one time startup actions, like checking for an update, were run multiple times when the main window was minimized and restored
+* changed: the updater presents a meaningful error report now when an update fails, instead of silently restarting the program
 * updated: russian language file
+* added: the default settings file is saved at the start, when none exists yet
+* added: the settings are automatically saved to file every 30 minutes, instead of just once at the program end
 
 *+Changes from 1.7.3.0 to 1.7.3.1:+* (6. August 2014)
 
