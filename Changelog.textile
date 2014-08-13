@@ -1,4 +1,4 @@
-*+Changes from 1.7.3.1 to 1.7.3.2:+* (in progress...)
+*+Changes from 1.7.3.1 to 1.7.3.2:+* (13. August 2014)
 
 * fixed: handling of missing access permissions at various locations, like write access for files and directories
 * fixed: one time startup actions, like checking for an update, were run multiple times when the main window was minimized and restored
