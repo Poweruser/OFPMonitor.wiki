@@ -1,3 +1,7 @@
+*+Changes from 1.7.3.2 to 1.7.3.3:+* (11. November 2014)
+
+* added: bulgarian language file, translated by Domcho
+
 *+Changes from 1.7.3.1 to 1.7.3.2:+* (13. August 2014)
 
 * fixed: handling of missing access permissions at various locations, like write access for files and directories
