@@ -1,3 +1,9 @@
+*+Changes from 1.7.3.3 to 1.7.3.4:+* (11. November 2014)
+
+* changed: querying of the game servers right after a server list update, instead of waiting until the timeout interval for querying has been passed
+* added: updating of the server list on startup
+* removed: Support for GameSpy's master server dropped
+
 *+Changes from 1.7.3.2 to 1.7.3.3:+* (11. November 2014)
 
 * added: bulgarian language file, translated by Domcho
