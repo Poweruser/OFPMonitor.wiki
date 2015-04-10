@@ -1,4 +1,4 @@
-*+Changes from 1.7.3.3 to 1.7.3.4:+* (11. November 2014)
+*+Changes from 1.7.3.3 to 1.7.3.4:+* (10. April 2015)
 
 * changed: querying of the game servers right after a server list update, instead of waiting until the timeout interval for querying has been passed
 * added: updating of the server list on startup
