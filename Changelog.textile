@@ -1,5 +1,6 @@
 *+Changes from 1.7.3.3 to 1.7.3.4:+* (10. April 2015)
 
+* fixed: manually added server addresses were not recognized if they were entered with leading or trailing whitespaces
 * changed: querying of the game servers right after a server list update, instead of waiting until the timeout interval for querying has been passed
 * added: updating of the server list on startup
 * removed: Support for GameSpy's master server dropped
