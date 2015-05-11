@@ -1,3 +1,10 @@
+*+Changes from 1.7.3.4 to 1.7.3.5:+* (in progress...)
+
+* fixed: very minor memory leak during the program termination (but the OS usually frees leaked memory after the process ended, so it didn't really have any bad effect)
+* fixed: the main window may have become unreachable when changing the desktop screen(s) setup (changing resolutions / adjusting additional screens)
+* fixed: servers in game state #4 (editing mission) have not been shown properly (this game state may occur on local game hosts, but not on dedicated servers)
+* added: integrity of update files is confirmed through MD5 hashes now
+
 *+Changes from 1.7.3.3 to 1.7.3.4:+* (10. April 2015)
 
 * fixed: manually added server addresses were not recognized if they were entered with leading or trailing whitespaces
