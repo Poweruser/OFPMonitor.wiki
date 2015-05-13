@@ -8,8 +8,8 @@ _MANUAL_UPDATE_REQUIRED_:0
 https://github.com/Poweruser/OFPMonitor/releases/download/1.7.3.4/
 [\DownloadLocation]
 [Release]
-OFPMonitor_v1.7.3.4.rar#1590012
+OFPMonitor_v1.7.3.4.rar#1590011
 [\Release]
 [ReleaseMD5]
-OFPMonitor_v1.7.3.4.rar#1590012#9b3b2b7a8929bf583e0db9faaace9368
+OFPMonitor_v1.7.3.4.rar#1590011#9b3b2b7a8929bf583e0db9faaace9367
 [\ReleaseMD5]
