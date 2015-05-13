@@ -5,7 +5,7 @@
 * fixed: servers in game state #4 (editing mission) have not been shown properly (this game state may occur on local game hosts, but not on dedicated servers)
 * changed: the URL to the list of the current master servers is stored and read from the program's config file now, in case it ever needs to be changed. If you need to set a different one, make sure it is a `http://` or `https://` URL
 * added: integrity of update files is confirmed through MD5 hashes now
-* updated: OpenSSL dynamic link library files (libeay32.dll and ssleay32.dll) from version 1.0.1h-i386-win32 (June 2014) to 1.0.1m-i386-win32 (March 2015). In case this causes issues or conflicts, the old files were backuped on an OFPMonitor update to the subfolder \backup
+* updated: OpenSSL dynamic link library files (libeay32.dll and ssleay32.dll) from version 1.0.1h-i386-win32 (June 2014) to 1.0.1m-i386-win32 (March 2015). If this causes issues or conflicts, you can copy over the old files, which were backuped on an OFPMonitor update to the subfolder \backup
 
 *+Changes from 1.7.3.3 to 1.7.3.4:+* (10. April 2015)
 
