@@ -1,4 +1,4 @@
-*+Changes from 1.7.3.4 to 1.7.3.5:+* (in progress...)
+*+Changes from 1.7.3.4 to 1.7.3.5:+* (13. May 2015)
 
 * fixed: very minor memory leak during the program termination (but the OS usually frees leaked memory after the process ended, so it didn't really have any bad effect)
 * fixed: the main window may have become unreachable when changing the desktop screen(s) setup (changing resolutions / adjusting additional screens). If that happens, the window position is changed to the center to the current main screen
