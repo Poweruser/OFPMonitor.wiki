@@ -1,9 +1,11 @@
 *+Changes from 1.7.3.4 to 1.7.3.5:+* (in progress...)
 
 * fixed: very minor memory leak during the program termination (but the OS usually frees leaked memory after the process ended, so it didn't really have any bad effect)
-* fixed: the main window may have become unreachable when changing the desktop screen(s) setup (changing resolutions / adjusting additional screens)
+* fixed: the main window may have become unreachable when changing the desktop screen(s) setup (changing resolutions / adjusting additional screens). If that happens, the window position is changed to the center to the current main screen
 * fixed: servers in game state #4 (editing mission) have not been shown properly (this game state may occur on local game hosts, but not on dedicated servers)
+* changed: the URL to the list of the current master servers is stored and read from the program's config file now, in case it ever needs to be changed. If you need to set a different one, make sure it is a `http://` or `https://` URL
 * added: integrity of update files is confirmed through MD5 hashes now
+* updated: OpenSSL dynamic link library files (libeay32.dll and ssleay32.dll) from version 1.0.1h-i386-win32 (June 2014) to 1.0.1m-i386-win32 (March 2015). If this causes issues or conflicts, you can copy over the old files, which were backuped on an OFPMonitor update to the subfolder \backup
 
 *+Changes from 1.7.3.3 to 1.7.3.4:+* (10. April 2015)
 
