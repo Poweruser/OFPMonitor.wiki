@@ -1,8 +1,7 @@
 [Online]
 213.92.154.12
-poweruser.no-ip.org
 [\Online]
 [Offline]
-84.187.119.151
+poweruser.no-ip.org
 operationflashpoint.be
 [\Offline]
