@@ -1,15 +1,15 @@
 [Header]
-Version = 1.7.3.4
+Version = 1.7.3.5
 [\Header]
 [Files]
 _MANUAL_UPDATE_REQUIRED_:0
 [\Files]
 [DownloadLocation]
-https://github.com/Poweruser/OFPMonitor/releases/download/1.7.3.4/
+https://github.com/Poweruser/OFPMonitor/releases/download/1.7.3.5/
 [\DownloadLocation]
 [Release]
-OFPMonitor_v1.7.3.4.rar#1590011
+OFPMonitor_v1.7.3.5.rar#15A0011
 [\Release]
 [ReleaseMD5]
-OFPMonitor_v1.7.3.4.rar#1590011#9b3b2b7a8929bf583e0db9faaace9367
+OFPMonitor_v1.7.3.5.rar#15900A1#9b3b2b7a8929bf583e0db9faaace9366
 [\ReleaseMD5]
