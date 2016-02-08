@@ -1,3 +1,7 @@
+*+Changes from 1.7.3.5 to 1.7.4.0:+* (17. January 2016)
+
+* fixed: failing https connections (403 - Forbidden) for downloading of the masterserver list, the update information file (and the archive of a new release) from the OFPMonitor repositories here on GitHub
+
 *+Changes from 1.7.3.4 to 1.7.3.5:+* (13. May 2015)
 
 * fixed: very minor memory leak during the program termination (but the OS usually frees leaked memory after the process ended, so it didn't really have any bad effect)
