@@ -1,6 +1,7 @@
 *+Changes from 1.7.3.5 to 1.7.4.0:+* (17. January 2016)
 
 * fixed: failing https connections (403 - Forbidden) for downloading of the masterserver list, the update information file (and the archive of a new release) from the OFPMonitor repositories here on GitHub
+* updated: OpenSSL dynamic link library files (libeay32.dll and ssleay32.dll) from version 1.0.1m-i386-win32 (March 2015) to 1.0.2e-i386-win32 (December 2015). If this causes issues or conflicts, you can copy over the old files, which were backuped on an OFPMonitor update to the subfolder \backup
 
 *+Changes from 1.7.3.4 to 1.7.3.5:+* (13. May 2015)
 
