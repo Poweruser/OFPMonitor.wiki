@@ -1,8 +1,9 @@
 [Online]
-213.92.133.197
+ofpmbackup.ddns.net
 [\Online]
 [Offline]
 213.92.154.12
+213.92.133.197
 poweruser.no-ip.org
 operationflashpoint.be
 [\Offline]
