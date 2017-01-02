@@ -1,8 +1,8 @@
 [Online]
-ofpmbackup.ddns.net
 master.ofpisnotdead.com
 [\Online]
 [Offline]
+ofpmbackup.ddns.net
 ofpisnotdead.com
 213.92.154.12
 213.92.133.197
