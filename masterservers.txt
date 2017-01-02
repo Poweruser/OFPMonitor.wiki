@@ -3,6 +3,7 @@ ofpmbackup.ddns.net
 master.ofpisnotdead.com
 [\Online]
 [Offline]
+ofpisnotdead.com
 213.92.154.12
 213.92.133.197
 poweruser.no-ip.org
