@@ -1,6 +1,6 @@
 [Online]
-master.ofpisnotdead.com
 ofpbackup.ddns.net
+master.ofpisnotdead.com
 [\Online]
 [Offline]
 ofpmbackup.ddns.net
