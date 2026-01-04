@@ -4,6 +4,6 @@ Welcome to the OFPMonitor wiki!
 Available language files: English, German, Russian, Dutch, Czech, French, Polish, Chinese
 
 "The How-to guide":https://github.com/Poweruser/OFPMonitor/wiki/The-'How-To'--guide
-"Screenshots":http://wiki.github.com/Poweruser/OFPMonitor/screenshots
-"The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/changelog
-"Suggestions, comments, or encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/contact
+"Screenshots":http://wiki.github.com/Poweruser/OFPMonitor/wiki/screenshots
+"The Changelog":http://wiki.github.com/Poweruser/OFPMonitor/wiki/changelog
+"Suggestions, comments, or encountering problems? Let me know":http://wiki.github.com/Poweruser/OFPMonitor/wiki/contact
