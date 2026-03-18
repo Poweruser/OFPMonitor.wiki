@@ -1,4 +1,4 @@
-*+Changes from 1.7.3.5 :+* (in progress ... January 2026)
+*+Changes from 1.7.4.0 :+* (in progress ... January 2026)
 
 * removed: IRC Chat
 * added: Support for the unofficial game versions 2.01, 2.02 and 2.03
